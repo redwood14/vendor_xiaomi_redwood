@@ -22154,6 +22154,7 @@ cc_prebuilt_library_shared {
                 "proprietary/system_ext/lib64/lib-imsvideocodec.so",
             ],
             shared_libs: [
+                "libgui_shim_redwood",
                 "lib-imsvtutils",
                 "lib-imsvtextutils",
                 "libcutils",
@@ -22862,6 +22863,7 @@ cc_prebuilt_library_shared {
                 "proprietary/system_ext/lib64/libwfdmmsrc_system.so",
             ],
             shared_libs: [
+                "libgui_shim_redwood",
                 "libbinder",
                 "libmmosal",
                 "liblog",
@@ -22991,9 +22993,9 @@ cc_prebuilt_library_shared {
                 "libmedia_helper",
                 "libaudioclient",
                 "libaudiobase",
-                "libaudiofoundation",
+                "libaudiofoundation_system",
                 "audioclient-types-aidl-cpp",
-                "android.media.audio.common.types-V5-cpp",
+                "android.media.audio.common.types-V6-cpp",
                 "libwfdmmsrc_system",
                 "libwfdavenhancements",
                 "libhidlbase",
